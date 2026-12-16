@@ -40,7 +40,7 @@
     <div class="logo">M</div>
     <div>
       <strong>Motiv</strong>
-      <div class="updated">Privacy Policy — Last updated: December 13, 2026</div>
+      <div class="updated">Privacy Policy — Last updated: December 15, 2026</div>
     </div>
   </header>
   <div class="langs"><a href="privacy.html">PT</a> · <a class="active" href="privacy-en.html">EN</a> · <a href="privacy-es.html">ES</a></div>
@@ -55,16 +55,30 @@
 
   <h1>Summary</h1>
   <p>Motiv <strong>does not collect, track, or share</strong> any personal data about you. All information used by the app — your blocking schedules, your goals, your streak history, and the health/activity data you authorize — stays on your iPhone, using the system's local storage (UserDefaults) and Apple's native permissions. If iCloud is turned on, a copy of your settings and progress is kept in <strong>your own iCloud account</strong>, so you don't lose anything when you switch iPhones — with no health data. Nothing is sent to our servers or to third parties.</p>
+  <p><strong>On Android:</strong> the same applies. Everything the app uses — your blocking schedules, your goals, your streak history, and the activity data you authorize in Health Connect — stays on your phone. Motiv for Android has no internet permission, no accounts or sign-in, no analytics and no ads, and sends nothing to our servers or to third parties.</p>
 
   <h1>What data Motiv accesses</h1>
   <h2>Apple HealthKit (optional)</h2>
   <p>If you authorize it, Motiv reads physical activity data (such as steps or workouts) directly from Apple Health to calculate your progress toward your daily goals. This read happens locally through Apple's operating system; Motiv never sends this data outside the device.</p>
 
+  <h2>Health Connect (Android, optional)</h2>
+  <p>If you authorize it, Motiv for Android reads three types of data from Health Connect, read-only: steps, distance, and active calories burned. This also happens in the background, so that the time you earned is released as soon as you reach your goal, even when the app is closed. Motiv never writes anything to Health Connect.</p>
+  <p>This data is used only to show your progress toward your daily movement goal, release the screen time you earned, and keep your streak and Mochi's progress. It is processed only on the device: it is never sent off the device, never shared, never sold, and never used for advertising.</p>
+  <p>You can revoke Motiv's access at any time in the Health Connect settings.</p>
+  <p>Motiv's use of information received from Health Connect adheres to the Health Connect Permissions policy, including the Limited Use requirements.</p>
+
   <h2>Screen Time / Family Controls (Apple)</h2>
   <p>Motiv uses Apple's official APIs (Family Controls and Device Activity) to block or allow access to other apps according to the rules you set yourself. These permissions are managed entirely by Apple's operating system; Motiv does not receive, view, or store the content of what you do in other apps — it only applies the blocking you defined.</p>
 
+  <h2>App limits on Android</h2>
+  <p>To limit the apps you chose, Motiv for Android uses two system permissions: usage access (to know which app is open on the screen) and "display over other apps" (to show the block screen). To do this, the app runs a foreground service with a visible notification. This information also stays only on your device.</p>
+
+  <h2>Notifications on Android</h2>
+  <p>Motiv for Android sends local notifications only, generated on the device itself. There is no push notification server.</p>
+
   <h2>In-app preferences and progress</h2>
   <p>Your settings, goals, streak history, and your virtual pet's (Mochi) progress are saved locally on your device, using iOS's standard storage. If iCloud is turned on on your iPhone, a copy of this information is kept in your own iCloud account (an Apple service), only to restore the app on a new iPhone. This copy does not include health data (steps, calories or distance), which stays only on your iPhone. Motiv has no access to your iCloud account or any other data in it.</p>
+  <p><strong>On Android:</strong> your settings, goals, streak, and progress are stored locally on your phone. If you have turned on Android's own backup, the system may keep a copy of your settings and progress (such as rules, goals, streak history, and Mochi's progress) in the backup of your own Google account — only when that backup is encrypted — or transfer it directly to a new phone. This copy does not include health data (steps, distance or calories) or your notes, which are never included in any backup; the apps you chose to limit and your usage time are left out as well. Uninstalling the app deletes its local data.</p>
 
   <h1>What Motiv does NOT do</h1>
   <ul>
@@ -74,9 +88,11 @@
     <li>Does not track you across apps or websites (Apple's "App Tracking Transparency" does not apply because Motiv simply doesn't track)</li>
   </ul>
   <p>These practices are formally declared in the Privacy Manifest that ships with the app on the App Store, as required by Apple.</p>
+  <p><strong>On Android:</strong> the app has no internet permission, no accounts, no analytics, no ads, and no third-party tracking SDKs.</p>
 
   <h1>Purchases and subscription</h1>
   <p>Motiv's purchases and subscriptions are processed entirely through Apple's StoreKit. Motiv has no access to your card or Apple account data — that is managed exclusively by Apple, under Apple's own privacy policy.</p>
+  <p><strong>On Android:</strong> subscriptions are purchased through Google Play Billing. Payment is handled by Google; Motiv does not receive your payment details.</p>
 
   <h1>Children</h1>
   <p>Motiv is not directed at children and does not knowingly collect data from minors.</p>

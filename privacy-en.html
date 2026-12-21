@@ -40,30 +40,30 @@
     <div class="logo">M</div>
     <div>
       <strong>Motiv</strong>
-      <div class="updated">Privacy Policy — Last updated: December 15, 2026</div>
+      <div class="updated">Privacy Policy — Last updated: <!-- CHANGE ON PUBLICATION --><span class="pub-date">[publication date]</span></div>
     </div>
   </header>
   <div class="langs"><a href="privacy.html">PT</a> · <a class="active" href="privacy-en.html">EN</a> · <a href="privacy-es.html">ES</a></div>
 
   <div class="card">
     <span class="pill">No tracking</span>
-    <span class="pill">No data collection</span>
-    <span class="pill">No servers of our own</span>
+    <span class="pill">No data collection outside the Park</span>
+    <span class="pill">Friends' Park: optional</span>
   </div>
 
   <p>Motiv is a productivity and digital wellbeing app developed independently by Angelica Lima. This policy explains, simply and directly, how Motiv handles your data.</p>
 
   <h1>Summary</h1>
-  <p>Motiv <strong>does not collect, track, or share</strong> any personal data about you. All information used by the app — your blocking schedules, your goals, your streak history, and the health/activity data you authorize — stays on your iPhone, using the system's local storage (UserDefaults) and Apple's native permissions. If iCloud is turned on, a copy of your settings and progress is kept in <strong>your own iCloud account</strong>, so you don't lose anything when you switch iPhones — with no health data. Nothing is sent to our servers or to third parties.</p>
-  <p><strong>On Android:</strong> the same applies. Everything the app uses — your blocking schedules, your goals, your streak history, and the activity data you authorize in Health Connect — stays on your phone. Motiv for Android has no internet permission, no accounts or sign-in, no analytics and no ads, and sends nothing to our servers or to third parties.</p>
+  <p>Motiv <strong>does not collect, track, or share</strong> any personal data about you. All information used by the app — your blocking schedules, your goals, your streak history, and the health/activity data you authorize — stays on your iPhone, using the system's local storage (UserDefaults) and Apple's native permissions. If iCloud is turned on, a copy of your settings and progress is kept in <strong>your own iCloud account</strong>, so you don't lose anything when you switch iPhones — with no health data. Nothing is sent to our servers or to third parties. The only exception is the <a href="#praca">Friends' Park</a>, which is optional: only if you join it, some data goes to a server, as explained below.</p>
+  <p><strong>On Android:</strong> the same applies. Everything the app uses — your blocking schedules, your goals, your streak history, and the activity data you authorize in Health Connect — stays on your phone. Motiv for Android does not use the internet, except for the <a href="#praca">Friends' Park</a> when you turn it on. It has no accounts with email or password, no analytics and no ads, and, outside the Park, sends nothing to our servers or to third parties.</p>
 
   <h1>What data Motiv accesses</h1>
   <h2>Apple HealthKit (optional)</h2>
-  <p>If you authorize it, Motiv reads physical activity data (such as steps or workouts) directly from Apple Health to calculate your progress toward your daily goals. This read happens locally through Apple's operating system; Motiv never sends this data outside the device.</p>
+  <p>If you authorize it, Motiv reads physical activity data (such as steps or workouts) directly from Apple Health to calculate your progress toward your daily goals. This read happens locally through Apple's operating system; Motiv never sends this data outside the device. The only exception is if you join the Friends' Park and turn on "Show my movement to friends" (off by default): then a few numbers from your day go to your friends, as explained in <a href="#praca">Friends' Park</a>.</p>
 
   <h2>Health Connect (Android, optional)</h2>
   <p>If you authorize it, Motiv for Android reads three types of data from Health Connect, read-only: steps, distance, and active calories burned. This also happens in the background, so that the time you earned is released as soon as you reach your goal, even when the app is closed. Motiv never writes anything to Health Connect.</p>
-  <p>This data is used only to show your progress toward your daily movement goal, release the screen time you earned, and keep your streak and Mochi's progress. It is processed only on the device: it is never sent off the device, never shared, never sold, and never used for advertising.</p>
+  <p>This data is used only to show your progress toward your daily movement goal, release the screen time you earned, and keep your streak and Mochi's progress. It is processed only on the device: it is never sold and never used for advertising. It only leaves the device if you join the Friends' Park and turn on "Show my movement to friends" (off by default). In that case, only the numbers from your day described in <a href="#praca">Friends' Park</a> go to the server, and only your friends see them. Otherwise, it is never sent off the device or shared.</p>
   <p>You can revoke Motiv's access at any time in the Health Connect settings.</p>
   <p>Motiv's use of information received from Health Connect adheres to the Health Connect Permissions policy, including the Limited Use requirements.</p>
 
@@ -74,21 +74,92 @@
   <p>To limit the apps you chose, Motiv for Android uses two system permissions: usage access (to know which app is open on the screen) and "display over other apps" (to show the block screen). To do this, the app runs a foreground service with a visible notification. This information also stays only on your device.</p>
 
   <h2>Notifications on Android</h2>
-  <p>Motiv for Android sends local notifications only, generated on the device itself. There is no push notification server.</p>
+  <p>Motiv for Android sends local notifications only, generated on the device itself. Outside the Friends' Park, there is no push notification server. The Park's notifications are explained in <a href="#praca">Friends' Park</a>.</p>
 
   <h2>In-app preferences and progress</h2>
   <p>Your settings, goals, streak history, and your virtual pet's (Mochi) progress are saved locally on your device, using iOS's standard storage. If iCloud is turned on on your iPhone, a copy of this information is kept in your own iCloud account (an Apple service), only to restore the app on a new iPhone. This copy does not include health data (steps, calories or distance), which stays only on your iPhone. Motiv has no access to your iCloud account or any other data in it.</p>
   <p><strong>On Android:</strong> your settings, goals, streak, and progress are stored locally on your phone. If you have turned on Android's own backup, the system may keep a copy of your settings and progress (such as rules, goals, streak history, and Mochi's progress) in the backup of your own Google account — only when that backup is encrypted — or transfer it directly to a new phone. This copy does not include health data (steps, distance or calories) or your notes, which are never included in any backup; the apps you chose to limit and your usage time are left out as well. Uninstalling the app deletes its local data.</p>
 
+  <h1 id="praca">Friends' Park (optional)</h1>
+  <!-- CONFERIR: Android version number that brings the Park (the Android app is at 1.0 today). -->
+  <p>The Friends' Park is where your Mochi meets your friends' Mochis. It is available starting with version 1.2 of Motiv for iPhone and in the version of Motiv for Android that brings the Park.</p>
+  <p><strong>This part only applies if you join the Park.</strong> The Park only starts sending data when you enter it and give your Mochi a name. If you never join the Park, or you use an earlier version of the app, nothing changes: everything stays only on your device, as described above.</p>
+  <!-- CONFERIR: no consent screen found in the code (iPhone and Android); the account is created when you confirm the Mochi's name. If a screen is added, change the sentence above to "when you enter it and accept the notice". -->
+
+  <h2>Where the data is stored</h2>
+  <p>The Park's data is stored in Firebase, a Google Cloud service, in the Cloud Firestore database. A Google Cloud function sends the Park's notifications. Google stores this data as a service provider for Motiv. Everything travels encrypted (HTTPS).</p>
+  <!-- CONFERIR: database region in the Firebase console (project docs say São Paulo, southamerica-east1). -->
+  <p>You don't create an account with an email, phone number or password. The app creates an anonymous Firebase sign-in and a random ID number. The key that proves this account is yours stays only on your device.</p>
+
+  <h2>What is sent</h2>
+  <ul>
+    <li><strong>Your Mochi:</strong> the name you give it (up to 12 characters), its stage (egg, baby, adult or legendary), the outfit it is wearing and the outfit's stars. The app does not accept some offensive names.</li>
+    <li><strong>Whether your Mochi went for a walk today:</strong> only "yes" and until when that is valid (the end of your day). The time you moved is not sent.</li>
+    <li><strong>Your streak</strong>, if it is on in "What I share" (on by default).</li>
+    <li><strong>Your movement, only if you turn on "Show my movement to friends"</strong> (off by default): a level from 0 to 4, how many goals you reached today, how much is left for the next goal, whether you reached all of them, your steps today, your rule's measure (steps, calories or distance) and how much you did in it today, and, for each of the last 7 days, only "moved" or "didn't move". These numbers come from Apple Health or Health Connect. The server keeps only the latest numbers. If you turn it off, the app deletes this data from the server and stops sending it.</li>
+    <li><strong>Your friend code</strong> (MOTIV-XXXX-XXXX), with a preview of your Mochi (name, stage, outfit and stars). The QR code is just this code. The camera is used only to scan a friend's QR code; no image leaves the device. You can create a new code at any time; the old one stops working.</li>
+    <li><strong>Friend requests and friendships:</strong> who asked, who received it, whether it was accepted and when. The request carries the name, stage and outfit of the requester's Mochi.</li>
+    <li><strong>Letters between friends:</strong> each letter is a ready-made phrase chosen from a list. The reply is a reaction, also from a list. There is no free text. It is sent with who sent it, to whom, whether it was read and when.</li>
+    <li><strong>Blocks and declines:</strong> who you blocked (with the name, stage and outfit of that person's Mochi, for your blocked list) and whose request you declined.</li>
+    <li><strong>Reports, if you make one:</strong> the reason (from a list), the reported Mochi's name at that moment and, if it is about a letter, the letter's phrase.</li>
+    <li><strong>Your Park choices:</strong> whether you accept letters, whether you take part in the week and whether you accept visits.</li>
+    <li><strong>Technical account data:</strong> when it was created, the version of the Park text and the day of the app's last contact.</li>
+    <li><strong>For the Park's notifications:</strong> the device's notification address (from Apple on iPhone, from Firebase Cloud Messaging on Android), the app's language and the date. They tell you about friend requests, accepted requests and new letters. You can turn notifications off in your device settings.</li>
+  </ul>
+
+  <h2>What is never sent</h2>
+  <ul>
+    <li>Your screen time, the apps you chose to limit, blocking schedules and your rule.</li>
+    <li>The minutes you earned or used.</li>
+    <li>Workouts and any other Apple Health or Health Connect data beyond the movement described above. And movement is only sent if you turn it on.</li>
+    <li>Email, phone number, contacts or location. The app does not ask for your real name (what is sent is the Mochi's name).</li>
+    <li>The nicknames you give your friends: they stay only on your device.</li>
+  </ul>
+
+  <h2>Who sees it</h2>
+  <ul>
+    <li><strong>Your friends:</strong> only people with an accepted friendship with you see your Mochi, whether it went for a walk today, your streak and, if you turn it on, your movement. Movement is shown to all your friends.</li>
+    <li><strong>People who receive a request from you</strong> see your Mochi's name, stage and outfit.</li>
+    <li><strong>People who have your code</strong> see your Mochi's preview before sending a request.</li>
+    <li><strong>Letters</strong> are seen only by the sender and the recipient.</li>
+    <li>Nobody can search for people in the Park. Nobody sees another person's friend list.</li>
+    <li>Blocks and declines are yours alone. The person blocked or declined is not told.</li>
+    <li>Reports are read only by the developer, to keep the Park safe.</li>
+    <li>Notifications go through Apple's or Google's notification service. They carry only the type of notice and the friend's Mochi name, never the letter.</li>
+    <li>The data is not sold, not used for advertising and not used to track you.</li>
+  </ul>
+
+  <h2>How long it is kept</h2>
+  <ul>
+    <li><strong>Mochi, code, movement and account:</strong> while you are in the Park.</li>
+    <li><strong>Friendships:</strong> until one of you removes, blocks, or deletes their Park data.</li>
+    <li><strong>Friend requests:</strong> until they are accepted, declined or canceled.</li>
+    <li><strong>Letters:</strong> on the server, until the recipient replies to or dismisses the letter. After that, they stay only on the devices.</li>
+    <li><strong>Blocks:</strong> until you unblock or delete your Park data.</li>
+    <li><strong>Reports:</strong> kept for the Park's safety, even after you delete your data. They don't contain your profile, only a random number.</li>
+    <li><strong>Notification address:</strong> until it changes, stops working or you delete your Park data.</li>
+  </ul>
+  <!-- CONFERIR: nothing expires automatically on the server today (pending request, inactive account, report). See the pt version. -->
+  <!-- CONFERIR: declines (recusas/) and sent-notification records (avisos/) are not deleted by "Delete my plaza data". See the pt version. -->
+
+  <h2>How to delete</h2>
+  <p>In the app, open your card in the Park and tap <strong>"Delete my plaza data"</strong>. The app deletes from the server your Mochi in the Park, your code, friendships, letters, the people you blocked, your movement, the notification address and the anonymous sign-in. It also deletes what the Park keeps on your device, such as friends, letters and nicknames. Your Mochi, outfits, rules and streak stay in Motiv. This cannot be undone.</p>
+  <p>Only reports (without your profile) and blocks that other people made against you, which belong to them, remain.</p>
+  <p>To stop showing something without leaving the Park, turn the item off in "What I share". It is deleted from the server.</p>
+  <!-- CONFERIR: there is no "Leave the Park" option (without deleting) in the app. -->
+  <!-- CONFERIR: the app says "Park" in most places but the button says "Delete my plaza data". Align the app or this text. -->
+  <p>Uninstalling the app does not delete your Park data from the server. If you no longer have the app, ask for deletion at the contact email at the end of this page.</p>
+  <!-- CONFERIR: Google Play asks for a web link to request account deletion. -->
+
   <h1>What Motiv does NOT do</h1>
   <ul>
-    <li>Does not collect personally identifiable data (name, email, location, contacts, etc.)</li>
+    <li>Does not collect personally identifiable data (name, email, location, contacts, etc.). In the Friends' Park, only what is described above is sent. The app does not ask for your real name, email or phone number.</li>
     <li>Does not use third-party analytics, advertising, or tracking SDKs</li>
-    <li>Does not sell, rent, or share any data with third parties</li>
+    <li>Does not sell, rent, or share any data with third parties. In the Friends' Park, the data is stored in Google Firebase (a service provider) and seen only by the friends you accepted.</li>
     <li>Does not track you across apps or websites (Apple's "App Tracking Transparency" does not apply because Motiv simply doesn't track)</li>
   </ul>
   <p>These practices are formally declared in the Privacy Manifest that ships with the app on the App Store, as required by Apple.</p>
-  <p><strong>On Android:</strong> the app has no internet permission, no accounts, no analytics, no ads, and no third-party tracking SDKs.</p>
+  <p><strong>On Android:</strong> the app only uses the internet for the Friends' Park, when you turn it on. It has no accounts with email or password, no analytics, no ads, and no third-party tracking SDKs. For the Park's notifications, it uses Google's Firebase Cloud Messaging.</p>
 
   <h1>Purchases and subscription</h1>
   <p>Motiv's purchases and subscriptions are processed entirely through Apple's StoreKit. Motiv has no access to your card or Apple account data — that is managed exclusively by Apple, under Apple's own privacy policy.</p>
@@ -96,6 +167,7 @@
 
   <h1>Children</h1>
   <p>Motiv is not directed at children and does not knowingly collect data from minors.</p>
+  <!-- CONFERIR: the Park does not ask for age in the code today. -->
 
   <h1>Changes to this policy</h1>
   <p>If this policy is updated, the new update date will be shown at the top of this page. We recommend reviewing it periodically.</p>

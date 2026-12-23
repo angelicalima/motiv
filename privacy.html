@@ -40,7 +40,7 @@
     <div class="logo">M</div>
     <div>
       <strong>Motiv</strong>
-      <div class="updated">Política de Privacidade — Última atualização: <!-- TROCAR NA PUBLICAÇÃO --><span class="pub-date">[data da publicação]</span></div>
+      <div class="updated">Política de Privacidade — Última atualização: <span class="pub-date">23 de dezembro de 2026</span></div>
     </div>
   </header>
   <div class="langs"><a class="active" href="privacy.html">PT</a> · <a href="privacy-en.html">EN</a> · <a href="privacy-es.html">ES</a></div>
@@ -81,30 +81,27 @@
   <p><strong>No Android:</strong> suas configurações, metas, sequência e progresso ficam guardados localmente no celular. Se você tiver ativado o backup do próprio Android, o sistema pode guardar uma cópia das suas configurações e do seu progresso (como regras, metas, histórico de sequência e progresso do Mochi) no backup da sua própria conta Google — somente quando esse backup é criptografado — ou transferi-la diretamente para um celular novo. Essa cópia não inclui dados de saúde (passos, distância ou calorias) nem os seus recados, que nunca entram em nenhum backup; os apps que você escolheu limitar e o seu tempo de uso também ficam de fora. Ao desinstalar o app, os dados locais dele são apagados.</p>
 
   <h1 id="praca">Praça dos amigos (opcional)</h1>
-  <!-- CONFERIR: número da versão do Android que traz a praça (hoje o app Android está na 1.0). -->
-  <p>A Praça dos amigos é o lugar onde o seu Mochi encontra os Mochis dos seus amigos. Ela existe a partir da versão 1.2 do Motiv para iPhone e na versão do Motiv para Android que trouxer a praça.</p>
-  <p><strong>Esta parte só vale para quem entra na praça.</strong> A praça só começa a enviar dados quando você entra nela e dá um nome ao seu Mochi. Se você nunca entra na praça, ou usa uma versão anterior do app, nada muda: tudo continua só no seu aparelho, como descrito acima.</p>
-  <!-- CONFERIR: não achei no código (iPhone e Android) uma tela de consentimento antes de entrar; hoje a conta é criada ao confirmar o nome do Mochi. Se a tela for criada, trocar a frase acima por "quando você entra nela e aceita o aviso". -->
+  <p>A Praça dos amigos é o lugar onde o seu Mochi encontra os Mochis dos seus amigos. No iPhone, ela existe a partir da versão 1.2 do Motiv. No Android, a praça chega em breve; o que esta seção diz sobre o Android vale a partir da versão do Android que trouxer a praça.</p>
+  <p><strong>Esta parte só vale para quem entra na praça.</strong> Na primeira vez que você abre a praça, o app mostra a tela "Bem-vindo à praça!", com um resumo do que os amigos veem e o link para esta política. A praça só começa a enviar dados depois que você toca em <strong>"Aceitar e entrar"</strong> e dá um nome ao seu Mochi. Se você toca em "Agora não", nada sai do aparelho. Se você nunca entra na praça, ou usa uma versão anterior do app, nada muda: tudo continua só no seu aparelho, como descrito acima.</p>
 
   <h2>Onde os dados ficam</h2>
   <p>Os dados da praça ficam no Firebase, um serviço do Google Cloud: no banco de dados Cloud Firestore. Uma função do Google Cloud envia as notificações da praça. O Google guarda esses dados como prestador de serviço do Motiv. Tudo viaja criptografado (HTTPS).</p>
-  <!-- CONFERIR: região do banco no console do Firebase (os documentos do projeto dizem São Paulo, southamerica-east1). Se confirmar, dá para acrescentar "no Brasil (São Paulo)". -->
-  <p>Você não cria conta com e-mail, telefone ou senha. O app cria um login anônimo do Firebase e um número de identificação aleatório. A chave que prova que essa conta é sua fica só no seu aparelho.</p>
+  <p>Você não cria conta com e-mail, telefone ou senha. O app cria um login anônimo do Firebase e um número de identificação aleatório. A chave que prova que essa conta é sua fica só no seu aparelho. Por isso, no iPhone, a conta da praça não passa para um aparelho novo: num iPhone novo a praça começa do zero, e os dados da conta antiga continuam no servidor até você apagar (veja <a href="#praca-apagar">Como apagar</a>).</p>
 
   <h2>O que é enviado</h2>
   <ul>
-    <li><strong>O seu Mochi:</strong> o nome que você dá a ele (até 12 caracteres), o estágio (ovo, filhote, adulto ou lendário), a roupinha que ele está usando e as estrelas dela. O app não aceita alguns nomes ofensivos.</li>
+    <li><strong>O seu Mochi:</strong> o nome que você dá a ele (até 12 caracteres), o estágio (ovo, filhote, adulto ou lendário), a roupinha que ele está usando, as estrelas dela e quais efeitos de brilho da roupinha estão ligados. O app não aceita alguns nomes ofensivos.</li>
     <li><strong>Se o Mochi passeou hoje:</strong> só "sim" e até quando isso vale (o fim do seu dia). A hora em que você se mexeu não é enviada.</li>
     <li><strong>A sua sequência de dias</strong>, se ela estiver ligada em "O que eu compartilho" (vem ligada).</li>
     <li><strong>O seu movimento, só se você ligar "Mostrar meu movimento aos amigos"</strong> (vem desligado): um nível de 0 a 4, quantas metas você bateu hoje, quanto falta para a próxima meta, se você bateu todas, os seus passos de hoje, a medida da sua regra (passos, calorias ou distância) e quanto você fez hoje nela, e, para cada um dos últimos 7 dias, só "se mexeu" ou "não se mexeu". Esses números vêm do Apple Health ou do Health Connect. O servidor guarda só os números mais recentes. Se você desligar, o app apaga esses dados do servidor e para de enviar.</li>
-    <li><strong>O seu código de amigo</strong> (MOTIV-XXXX-XXXX), com uma prévia do seu Mochi (nome, estágio, roupinha e estrelas). O QR code é só esse código. A câmera serve só para ler o QR de um amigo; nenhuma imagem sai do aparelho. Você pode gerar um código novo a qualquer momento; o antigo deixa de valer.</li>
+    <li><strong>O seu código de amigo</strong> (MOTIV-XXXX-XXXX), com uma prévia do seu Mochi (nome, estágio, roupinha e estrelas). O QR code e o link de convite levam só esse código. A câmera serve só para ler o QR de um amigo; nenhuma imagem sai do aparelho. Você pode gerar um código novo a qualquer momento; o antigo deixa de valer.</li>
     <li><strong>Pedidos de amizade e amizades:</strong> quem pediu, quem recebeu, se foi aceito e quando. O pedido leva o nome, o estágio e a roupinha do Mochi de quem pediu.</li>
     <li><strong>Cartas entre amigos:</strong> cada carta é uma frase pronta, escolhida numa lista. A resposta é uma reação, também de uma lista. Não existe texto livre. Vai junto quem mandou, para quem, se já foi lida e quando.</li>
-    <li><strong>Bloqueios:</strong> quem você bloqueou (com o nome, o estágio e a roupinha do Mochi dessa pessoa, para a sua lista de bloqueados).</li>
-    <li><strong>Denúncias, se você fizer uma:</strong> o motivo (de uma lista), o nome do Mochi denunciado naquele momento e, se for sobre uma carta, a frase da carta.</li>
+    <li><strong>Bloqueios:</strong> quem você bloqueou (com o nome, o estágio e a roupinha do Mochi dessa pessoa, para a sua lista de bloqueados) e se vocês eram amigos.</li>
+    <li><strong>Denúncias, se você fizer uma:</strong> o motivo (de uma lista), o seu número aleatório e o da pessoa denunciada, o nome do Mochi denunciado naquele momento, a data e, se for sobre uma carta, a frase da carta.</li>
     <li><strong>As suas escolhas da praça:</strong> se você aceita cartas, se participa da semana e se aceita visitas.</li>
-    <li><strong>Dados técnicos da conta:</strong> quando ela foi criada, a versão do texto da praça e o dia do último contato do app.</li>
-    <li><strong>Para as notificações da praça:</strong> o endereço de notificação do aparelho (da Apple no iPhone, do Firebase Cloud Messaging no Android), o idioma do app e a data. Elas avisam de pedido de amizade, pedido aceito e carta nova. Você pode desligar as notificações nos ajustes do aparelho.</li>
+    <li><strong>Dados técnicos da conta:</strong> quando ela foi criada, qual versão do texto "Bem-vindo à praça!" você aceitou e quando, e o dia do último contato do app.</li>
+    <li><strong>Para as notificações da praça:</strong> o endereço de notificação do aparelho (da Apple no iPhone, do Firebase Cloud Messaging no Android), qual desses serviços entrega o aviso, o idioma do app e a data. Elas avisam de pedido de amizade, pedido aceito e carta nova. Para não mandar a mesma notificação duas vezes, o servidor guarda um registro de cada uma: o tipo, os números aleatórios das duas pessoas e a hora. Você pode desligar as notificações nos ajustes do aparelho.</li>
   </ul>
 
   <h2>O que nunca é enviado</h2>
@@ -112,8 +109,8 @@
     <li>O seu tempo de tela, os apps que você escolheu limitar, os horários de bloqueio e a sua regra.</li>
     <li>Os minutos que você ganhou ou usou.</li>
     <li>Treinos e qualquer outro dado do Apple Health ou do Health Connect além do movimento descrito acima. E o movimento só vai se você ligar.</li>
-    <li>E-mail, telefone, contatos ou localização. O app não pede o seu nome verdadeiro (o que vai é o nome do Mochi).</li>
-    <li>Os apelidos que você dá aos amigos: eles ficam só no seu aparelho.</li>
+    <li>E-mail, telefone, contatos, localização ou idade. O app não pede o seu nome verdadeiro (o que vai é o nome do Mochi).</li>
+    <li>Os apelidos que você dá aos amigos: eles ficam guardados no seu aparelho e nunca vão para o servidor da praça.</li>
   </ul>
 
   <h2>Quem vê</h2>
@@ -124,37 +121,44 @@
     <li><strong>As cartas</strong> só são vistas por quem mandou e por quem recebeu.</li>
     <li>Ninguém busca pessoas na praça. Ninguém vê a lista de amigos de outra pessoa.</li>
     <li>Os bloqueios são só seus. Quem foi bloqueado ou recusado não é avisado.</li>
-    <li>As denúncias só são lidas pela desenvolvedora, para cuidar da segurança da praça.</li>
-    <li>As notificações passam pelo serviço de notificações da Apple ou do Google. Elas levam só o tipo do aviso e o nome do Mochi do amigo, nunca a carta.</li>
+    <li>As denúncias não aparecem para ninguém no app. Quem lê é a desenvolvedora, que administra o servidor e pode acessar os dados da praça para manter o serviço e cuidar da segurança.</li>
+    <li>As notificações passam pelo serviço de notificações da Apple ou do Google. Elas levam o tipo do aviso, o nome do Mochi do amigo e o número aleatório dele (para o app abrir no lugar certo), nunca a carta.</li>
     <li>Os dados não são vendidos, não são usados para publicidade e não servem para rastrear você.</li>
   </ul>
 
   <h2>Por quanto tempo</h2>
+  <p>Hoje nada vence sozinho no servidor: os dados ficam até acontecer o que está descrito abaixo ou até você apagar.</p>
   <ul>
-    <li><strong>Mochi, código, movimento e conta:</strong> enquanto você estiver na praça.</li>
+    <li><strong>Mochi, código, movimento e conta:</strong> até você apagar os dados da praça. Se você parar de usar o app, eles continuam no servidor até você apagar ou pedir a exclusão.</li>
     <li><strong>Amizades:</strong> até um de vocês remover, bloquear ou apagar os dados da praça.</li>
     <li><strong>Pedidos de amizade:</strong> até serem aceitos, recusados ou cancelados.</li>
     <li><strong>Cartas:</strong> no servidor, até quem recebeu responder ou dispensar a carta. Depois disso, elas ficam só nos aparelhos.</li>
     <li><strong>Bloqueios:</strong> até você desbloquear ou apagar os dados da praça.</li>
-    <li><strong>Denúncias:</strong> ficam guardadas para a segurança da praça, mesmo depois que você apaga os seus dados. Elas não têm o seu perfil, só um número aleatório.</li>
+    <li><strong>Denúncias:</strong> ficam guardadas para a segurança da praça, mesmo depois que você apaga os seus dados. Elas não têm o seu perfil, só números aleatórios.</li>
     <li><strong>Endereço de notificação:</strong> até mudar, deixar de funcionar ou você apagar os dados da praça.</li>
+    <li><strong>Registros das notificações enviadas:</strong> ficam guardados no servidor, só com números aleatórios, o tipo e a hora.</li>
   </ul>
-  <!-- CONFERIR: hoje nada vence sozinho no servidor (pedido pendente, conta parada, denúncia). O plano falava em 30 dias para pedidos, 6 meses para denúncias e 24 meses para conta parada, mas isso não está no código. Se for criado, colocar os prazos aqui. -->
-  <!-- CONFERIR: as recusas (recusas/{você}/lista) e os registros das notificações enviadas (avisos/, com os números aleatórios dos dois amigos) não são apagados por "Apagar meus dados da praça". Ou o app/servidor passa a apagar, ou esta política precisa dizer que ficam. -->
 
-  <h2>Como apagar</h2>
-  <p>No app, abra a sua ficha na praça e toque em <strong>"Apagar meus dados da praça"</strong>. O app apaga do servidor o seu Mochi na praça, o código, as amizades, as cartas, quem você bloqueou, o movimento, o endereço de notificação e o login anônimo. Também apaga o que a praça guarda no aparelho, como os amigos, as cartas e os apelidos. O seu Mochi, as roupinhas, as regras e a sequência continuam no Motiv. Não dá para desfazer.</p>
-  <p>Ficam só as denúncias (sem o seu perfil) e os bloqueios que outras pessoas fizeram contra você, que são delas.</p>
-  <p>Para parar de mostrar uma coisa sem sair da praça, desligue o item em "O que eu compartilho". Ele é apagado do servidor.</p>
-  <!-- CONFERIR: não existe no app a opção "Sair da praça" (sem apagar). Só existe "Apagar meus dados da praça". Se for criada, descrever aqui. -->
-  <p>Desinstalar o app não apaga os dados da praça do servidor. Se você não tem mais o app, peça a exclusão pelo e-mail de contato no fim desta página.</p>
-  <!-- CONFERIR: o Google Play pede um link na web para pedir a exclusão da conta. Se for criada uma página, colocar o link aqui. -->
+  <h2>Como denunciar e bloquear</h2>
+  <ul>
+    <li><strong>Na ficha de um amigo</strong> (toque no Mochi dele na praça), o botão "Mais opções" tem "Remover amigo", "Bloquear" e "Denunciar".</li>
+    <li><strong>Numa carta recebida</strong>, dá para escolher "Denunciar esta carta" ou bloquear quem mandou.</li>
+    <li>Ao denunciar, você escolhe o motivo: "Nome ofensivo" ou "Não conheço essa pessoa". A denúncia vai para análise da desenvolvedora.</li>
+    <li>Ao bloquear, a amizade é desfeita: vocês deixam de se ver na praça, e a pessoa não consegue mais pedir amizade nem mandar cartas para você. Ela não é avisada. Para desbloquear, toque na engrenagem da praça ("O que eu compartilho") e vá em "Bloqueados".</li>
+    <li>Nomes ofensivos e abuso não são aceitos. Se um nome for denunciado e considerado ofensivo, a desenvolvedora troca o nome desse Mochi por "Mochi" e guarda no servidor o nome barrado, junto do número aleatório da conta. Quem desrespeitar pode ser removido da praça.</li>
+  </ul>
+
+  <h2 id="praca-apagar">Como apagar</h2>
+  <p>No app, entre na praça, toque no seu próprio Mochi para abrir a sua ficha e toque em <strong>"Apagar meus dados da praça"</strong>, no fim da ficha. Confirme em "Apagar". O app apaga do servidor o seu Mochi na praça, o código, as amizades, as cartas, quem você bloqueou, o movimento, o endereço de notificação, a conta e o login anônimo. Também apaga o que a praça guarda no aparelho, como os amigos, as cartas e os apelidos. O seu Mochi, as roupinhas, as regras e a sequência continuam no Motiv. Não dá para desfazer.</p>
+  <p>O que <strong>não</strong> é apagado por esse botão: as denúncias (feitas por você ou contra você), os bloqueios que outras pessoas fizeram contra você (são delas), os registros das notificações já enviadas, o registro de um nome barrado pela moderação, se houver, e registros de pedidos recusados ou de visitas gravados por versões de teste anteriores à 1.2. Nenhum deles tem o seu perfil, só números aleatórios (o do nome barrado tem também esse nome). Para pedir que sejam apagados, escreva para o e-mail de contato.</p>
+  <p>Para parar de mostrar uma coisa sem apagar tudo, desligue o item em "O que eu compartilho". Ele é apagado do servidor. Não existe uma opção de sair da praça guardando os dados: para sair, use "Apagar meus dados da praça".</p>
+  <p>Desinstalar o app não apaga os dados da praça do servidor. Se você não tem mais o app, veja como pedir a exclusão em <a href="delete.html">Como apagar a conta e os dados da praça</a>.</p>
 
   <h1>O que o Motiv NÃO faz</h1>
   <ul>
     <li>Não coleta dados pessoais identificáveis (nome, e-mail, localização, contatos, etc.). Na Praça dos amigos, só vai o que está descrito acima. O app não pede o seu nome verdadeiro, e-mail ou telefone.</li>
     <li>Não usa SDKs de analytics, publicidade ou rastreamento de terceiros</li>
-    <li>Não vende, aluga ou compartilha qualquer dado com terceiros. Na Praça dos amigos, os dados ficam no Google Firebase (prestador de serviço) e são vistos só pelos amigos que você aceitou.</li>
+    <li>Não vende, aluga ou compartilha qualquer dado com terceiros. Na Praça dos amigos, os dados ficam no Google Firebase (prestador de serviço) e são vistos só por quem está descrito em "Quem vê", acima.</li>
     <li>Não rastreia você entre apps ou sites (conforme a política de rastreamento da Apple — "App Tracking Transparency" não se aplica porque o Motiv simplesmente não rastreia)</li>
   </ul>
   <p>Essas práticas estão declaradas formalmente no arquivo de privacidade (<em>Privacy Manifest</em>) que acompanha o app na App Store, exigido pela própria Apple.</p>
@@ -166,7 +170,7 @@
 
   <h1>Crianças</h1>
   <p>O Motiv não é direcionado a crianças e não coleta intencionalmente dados de menores de idade.</p>
-  <!-- CONFERIR: a praça não pede idade no código hoje (o plano sugeria só para 13+). Se o app passar a pedir, dizer a regra aqui. -->
+  <p>A Praça dos amigos não pede a sua idade nem a verifica. Se você é pai, mãe ou responsável e acha que uma criança entrou na praça, escreva para o e-mail de contato abaixo para pedir a exclusão dos dados.</p>
 
   <h1>Alterações nesta política</h1>
   <p>Caso esta política seja atualizada, a nova data de atualização será indicada no topo desta página. Recomendamos revisá-la periodicamente.</p>

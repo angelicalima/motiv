@@ -40,7 +40,7 @@
     <div class="logo">M</div>
     <div>
       <strong>Motiv</strong>
-      <div class="updated">Política de Privacidad — Última actualización: <!-- CAMBIAR AL PUBLICAR --><span class="pub-date">[fecha de publicación]</span></div>
+      <div class="updated">Política de Privacidad — Última actualización: <span class="pub-date">23 de diciembre de 2026</span></div>
     </div>
   </header>
   <div class="langs"><a href="privacy.html">PT</a> · <a href="privacy-en.html">EN</a> · <a class="active" href="privacy-es.html">ES</a></div>
@@ -81,30 +81,27 @@
   <p><strong>En Android:</strong> tu configuración, metas, racha y progreso se guardan localmente en tu teléfono. Si activaste la copia de seguridad del propio Android, el sistema puede guardar una copia de tu configuración y tu progreso (como reglas, metas, historial de racha y progreso de Mochi) en la copia de seguridad de tu propia cuenta de Google — solo cuando esa copia está cifrada — o transferirla directamente a un teléfono nuevo. Esta copia no incluye datos de salud (pasos, distancia o calorías) ni tus notas, que nunca entran en ninguna copia de seguridad; las apps que elegiste limitar y tu tiempo de uso también quedan fuera. Al desinstalar la app, sus datos locales se borran.</p>
 
   <h1 id="praca">Plaza de los amigos (opcional)</h1>
-  <!-- CONFERIR: número de la versión de Android que trae la Plaza (hoy la app de Android está en la 1.0). -->
-  <p>La Plaza de los amigos es el lugar donde tu Mochi se encuentra con los Mochis de tus amigos. Existe a partir de la versión 1.2 de Motiv para iPhone y en la versión de Motiv para Android que traiga la Plaza.</p>
-  <p><strong>Esta parte solo aplica si entras en la Plaza.</strong> La Plaza solo empieza a enviar datos cuando entras en ella y le das un nombre a tu Mochi. Si nunca entras en la Plaza, o usas una versión anterior de la app, nada cambia: todo sigue solo en tu dispositivo, como se describe arriba.</p>
-  <!-- CONFERIR: no encontré en el código (iPhone y Android) una pantalla de consentimiento; la cuenta se crea al confirmar el nombre del Mochi. Ver la versión pt. -->
+  <p>La Plaza de los amigos es el lugar donde tu Mochi se encuentra con los Mochis de tus amigos. En iPhone, existe a partir de la versión 1.2 de Motiv. En Android, la Plaza llega pronto; lo que esta sección dice sobre Android aplica a partir de la versión de Android que traiga la Plaza.</p>
+  <p><strong>Esta parte solo aplica si entras en la Plaza.</strong> La primera vez que abres la Plaza, la app muestra la pantalla "¡Bienvenido a la plaza!", con un resumen de lo que ven los amigos y el enlace a esta política. La Plaza solo empieza a enviar datos después de que tocas <strong>"Aceptar y entrar"</strong> y le das un nombre a tu Mochi. Si tocas "Ahora no", nada sale de tu dispositivo. Si nunca entras en la Plaza, o usas una versión anterior de la app, nada cambia: todo sigue solo en tu dispositivo, como se describe arriba.</p>
 
   <h2>Dónde se guardan los datos</h2>
   <p>Los datos de la Plaza se guardan en Firebase, un servicio de Google Cloud, en la base de datos Cloud Firestore. Una función de Google Cloud envía las notificaciones de la Plaza. Google guarda estos datos como proveedor de servicios de Motiv. Todo viaja cifrado (HTTPS).</p>
-  <!-- CONFERIR: región de la base de datos en la consola de Firebase (los documentos del proyecto dicen São Paulo, southamerica-east1). -->
-  <p>No creas una cuenta con correo, teléfono ni contraseña. La app crea un inicio de sesión anónimo de Firebase y un número de identificación aleatorio. La clave que prueba que esa cuenta es tuya se queda solo en tu dispositivo.</p>
+  <p>No creas una cuenta con correo, teléfono ni contraseña. La app crea un inicio de sesión anónimo de Firebase y un número de identificación aleatorio. La clave que prueba que esa cuenta es tuya se queda solo en tu dispositivo. Por eso, en iPhone la cuenta de la Plaza no pasa a un dispositivo nuevo: en un iPhone nuevo la Plaza empieza de cero, y los datos de la cuenta anterior siguen en el servidor hasta que los borres (mira <a href="#praca-apagar">Cómo borrar</a>).</p>
 
   <h2>Qué se envía</h2>
   <ul>
-    <li><strong>Tu Mochi:</strong> el nombre que le das (hasta 12 caracteres), la etapa (huevo, cría, adulto o legendario), la ropita que lleva puesta y sus estrellas. La app no acepta algunos nombres ofensivos.</li>
+    <li><strong>Tu Mochi:</strong> el nombre que le das (hasta 12 caracteres), la etapa (huevo, cría, adulto o legendario), la ropita que lleva puesta, sus estrellas y qué efectos de brillo de la ropita están activados. La app no acepta algunos nombres ofensivos.</li>
     <li><strong>Si el Mochi paseó hoy:</strong> solo "sí" y hasta cuándo vale (el fin de tu día). La hora en que te moviste no se envía.</li>
     <li><strong>Tu racha</strong>, si está activada en "Lo que comparto" (viene activada).</li>
     <li><strong>Tu movimiento, solo si activas "Mostrar mi movimiento a los amigos"</strong> (viene desactivado): un nivel de 0 a 4, cuántas metas cumpliste hoy, cuánto falta para la próxima meta, si cumpliste todas, tus pasos de hoy, la medida de tu regla (pasos, calorías o distancia) y cuánto hiciste hoy en ella, y, para cada uno de los últimos 7 días, solo "se movió" o "no se movió". Estos números vienen de Apple Health o de Health Connect. El servidor guarda solo los números más recientes. Si lo desactivas, la app borra estos datos del servidor y deja de enviarlos.</li>
-    <li><strong>Tu código de amigo</strong> (MOTIV-XXXX-XXXX), con una vista previa de tu Mochi (nombre, etapa, ropita y estrellas). El código QR es solo ese código. La cámara sirve solo para leer el QR de un amigo; ninguna imagen sale del dispositivo. Puedes generar un código nuevo cuando quieras; el anterior deja de valer.</li>
+    <li><strong>Tu código de amigo</strong> (MOTIV-XXXX-XXXX), con una vista previa de tu Mochi (nombre, etapa, ropita y estrellas). El código QR y el enlace de invitación llevan solo ese código. La cámara sirve solo para leer el QR de un amigo; ninguna imagen sale del dispositivo. Puedes generar un código nuevo cuando quieras; el anterior deja de valer.</li>
     <li><strong>Solicitudes de amistad y amistades:</strong> quién pidió, quién recibió, si se aceptó y cuándo. La solicitud lleva el nombre, la etapa y la ropita del Mochi de quien pidió.</li>
     <li><strong>Cartas entre amigos:</strong> cada carta es una frase lista, elegida de una lista. La respuesta es una reacción, también de una lista. No hay texto libre. Va junto quién la mandó, para quién, si ya se leyó y cuándo.</li>
-    <li><strong>Bloqueos:</strong> a quién bloqueaste (con el nombre, la etapa y la ropita del Mochi de esa persona, para tu lista de bloqueados).</li>
-    <li><strong>Denuncias, si haces una:</strong> el motivo (de una lista), el nombre del Mochi denunciado en ese momento y, si es sobre una carta, la frase de la carta.</li>
+    <li><strong>Bloqueos:</strong> a quién bloqueaste (con el nombre, la etapa y la ropita del Mochi de esa persona, para tu lista de bloqueados) y si eran amigos.</li>
+    <li><strong>Denuncias, si haces una:</strong> el motivo (de una lista), tu número aleatorio y el de la persona denunciada, el nombre del Mochi denunciado en ese momento, la fecha y, si es sobre una carta, la frase de la carta.</li>
     <li><strong>Tus elecciones de la Plaza:</strong> si aceptas cartas, si participas en la semana y si aceptas visitas.</li>
-    <li><strong>Datos técnicos de la cuenta:</strong> cuándo se creó, la versión del texto de la Plaza y el día del último contacto de la app.</li>
-    <li><strong>Para las notificaciones de la Plaza:</strong> la dirección de notificaciones del dispositivo (de Apple en iPhone, de Firebase Cloud Messaging en Android), el idioma de la app y la fecha. Avisan de solicitudes de amistad, solicitudes aceptadas y cartas nuevas. Puedes desactivar las notificaciones en los ajustes del dispositivo.</li>
+    <li><strong>Datos técnicos de la cuenta:</strong> cuándo se creó, qué versión del texto "¡Bienvenido a la plaza!" aceptaste y cuándo, y el día del último contacto de la app.</li>
+    <li><strong>Para las notificaciones de la Plaza:</strong> la dirección de notificaciones del dispositivo (de Apple en iPhone, de Firebase Cloud Messaging en Android), cuál de esos servicios entrega el aviso, el idioma de la app y la fecha. Avisan de solicitudes de amistad, solicitudes aceptadas y cartas nuevas. Para no mandar la misma notificación dos veces, el servidor guarda un registro de cada una: el tipo, los números aleatorios de las dos personas y la hora. Puedes desactivar las notificaciones en los ajustes del dispositivo.</li>
   </ul>
 
   <h2>Qué nunca se envía</h2>
@@ -112,8 +109,8 @@
     <li>Tu tiempo de pantalla, las apps que elegiste limitar, los horarios de bloqueo y tu regla.</li>
     <li>Los minutos que ganaste o usaste.</li>
     <li>Entrenamientos y cualquier otro dato de Apple Health o de Health Connect además del movimiento descrito arriba. Y el movimiento solo se envía si lo activas.</li>
-    <li>Correo, teléfono, contactos o ubicación. La app no pide tu nombre real (lo que se envía es el nombre del Mochi).</li>
-    <li>Los apodos que les pones a tus amigos: se quedan solo en tu dispositivo.</li>
+    <li>Correo, teléfono, contactos, ubicación o edad. La app no pide tu nombre real (lo que se envía es el nombre del Mochi).</li>
+    <li>Los apodos que les pones a tus amigos: se guardan en tu dispositivo y nunca van al servidor de la Plaza.</li>
   </ul>
 
   <h2>Quién lo ve</h2>
@@ -124,37 +121,44 @@
     <li><strong>Las cartas</strong> solo las ven quien las mandó y quien las recibió.</li>
     <li>Nadie puede buscar personas en la Plaza. Nadie ve la lista de amigos de otra persona.</li>
     <li>Los bloqueos son solo tuyos. A quien bloqueas o rechazas no se le avisa.</li>
-    <li>Las denuncias solo las lee la desarrolladora, para cuidar la seguridad de la Plaza.</li>
-    <li>Las notificaciones pasan por el servicio de notificaciones de Apple o de Google. Llevan solo el tipo de aviso y el nombre del Mochi del amigo, nunca la carta.</li>
+    <li>Las denuncias no se muestran a nadie en la app. Las lee la desarrolladora, que administra el servidor y puede acceder a los datos de la Plaza para mantener el servicio y cuidar la seguridad.</li>
+    <li>Las notificaciones pasan por el servicio de notificaciones de Apple o de Google. Llevan el tipo de aviso, el nombre del Mochi del amigo y su número aleatorio (para que la app se abra en el lugar correcto), nunca la carta.</li>
     <li>Los datos no se venden, no se usan para publicidad y no sirven para rastrearte.</li>
   </ul>
 
   <h2>Por cuánto tiempo</h2>
+  <p>Hoy nada vence solo en el servidor: los datos se quedan hasta que pase lo que se describe abajo o hasta que los borres.</p>
   <ul>
-    <li><strong>Mochi, código, movimiento y cuenta:</strong> mientras estés en la Plaza.</li>
+    <li><strong>Mochi, código, movimiento y cuenta:</strong> hasta que borres tus datos de la Plaza. Si dejas de usar la app, siguen en el servidor hasta que los borres o pidas el borrado.</li>
     <li><strong>Amistades:</strong> hasta que uno de ustedes elimine, bloquee o borre sus datos de la Plaza.</li>
     <li><strong>Solicitudes de amistad:</strong> hasta que se acepten, se rechacen o se cancelen.</li>
     <li><strong>Cartas:</strong> en el servidor, hasta que quien la recibió responda o descarte la carta. Después, quedan solo en los dispositivos.</li>
     <li><strong>Bloqueos:</strong> hasta que desbloquees o borres tus datos de la Plaza.</li>
-    <li><strong>Denuncias:</strong> se guardan para la seguridad de la Plaza, incluso después de que borres tus datos. No tienen tu perfil, solo un número aleatorio.</li>
+    <li><strong>Denuncias:</strong> se guardan para la seguridad de la Plaza, incluso después de que borres tus datos. No tienen tu perfil, solo números aleatorios.</li>
     <li><strong>Dirección de notificaciones:</strong> hasta que cambie, deje de funcionar o borres tus datos de la Plaza.</li>
+    <li><strong>Registros de las notificaciones enviadas:</strong> se guardan en el servidor, solo con números aleatorios, el tipo y la hora.</li>
   </ul>
-  <!-- CONFERIR: hoy nada vence solo en el servidor (solicitud pendiente, cuenta inactiva, denuncia). Ver la versión pt. -->
-  <!-- CONFERIR: los rechazos (recusas/) y los registros de notificaciones enviadas (avisos/) no se borran con "Borrar mis datos de la plaza". Ver la versión pt. -->
 
-  <h2>Cómo borrar</h2>
-  <p>En la app, abre tu ficha en la Plaza y toca <strong>"Borrar mis datos de la plaza"</strong>. La app borra del servidor tu Mochi en la Plaza, el código, las amistades, las cartas, a quién bloqueaste, el movimiento, la dirección de notificaciones y el inicio de sesión anónimo. También borra lo que la Plaza guarda en el dispositivo, como los amigos, las cartas y los apodos. Tu Mochi, las ropitas, las reglas y la racha siguen en Motiv. No se puede deshacer.</p>
-  <p>Solo quedan las denuncias (sin tu perfil) y los bloqueos que otras personas hicieron contra ti, que son de ellas.</p>
-  <p>Para dejar de mostrar algo sin salir de la Plaza, desactiva el elemento en "Lo que comparto". Se borra del servidor.</p>
-  <!-- CONFERIR: no existe en la app la opción "Salir de la plaza" (sin borrar). -->
-  <p>Desinstalar la app no borra tus datos de la Plaza del servidor. Si ya no tienes la app, pide el borrado al correo de contacto al final de esta página.</p>
-  <!-- CONFERIR: Google Play pide un enlace web para solicitar el borrado de la cuenta. -->
+  <h2>Cómo denunciar y bloquear</h2>
+  <ul>
+    <li><strong>En la ficha de un amigo</strong> (toca su Mochi en la Plaza), el botón "Más opciones" tiene "Eliminar amigo", "Bloquear" y "Denunciar".</li>
+    <li><strong>En una carta recibida</strong>, puedes elegir "Denunciar esta carta" o bloquear a quien la mandó.</li>
+    <li>Al denunciar, eliges el motivo: "Nombre ofensivo" o "No conozco a esta persona". La denuncia va a revisión de la desarrolladora.</li>
+    <li>Al bloquear, la amistad se termina: dejan de verse en la Plaza, y la persona ya no puede enviarte solicitudes de amistad ni cartas. No se le avisa. Para desbloquear, toca el engranaje de la Plaza ("Lo que comparto") y ve a "Bloqueados".</li>
+    <li>No se aceptan nombres ofensivos ni abusos. Si un nombre es denunciado y se considera ofensivo, la desarrolladora cambia el nombre de ese Mochi por "Mochi" y guarda en el servidor el nombre vetado, junto con el número aleatorio de la cuenta. Quien falte al respeto puede ser eliminado de la Plaza.</li>
+  </ul>
+
+  <h2 id="praca-apagar">Cómo borrar</h2>
+  <p>En la app, entra en la Plaza, toca tu propio Mochi para abrir tu ficha y toca <strong>"Borrar mis datos de la plaza"</strong>, al final de la ficha. Confirma con "Borrar". La app borra del servidor tu Mochi en la Plaza, el código, las amistades, las cartas, a quién bloqueaste, el movimiento, la dirección de notificaciones, la cuenta y el inicio de sesión anónimo. También borra lo que la Plaza guarda en el dispositivo, como los amigos, las cartas y los apodos. Tu Mochi, las ropitas, las reglas y la racha siguen en Motiv. No se puede deshacer.</p>
+  <p>Lo que este botón <strong>no</strong> borra: las denuncias (hechas por ti o contra ti), los bloqueos que otras personas hicieron contra ti (son de ellas), los registros de las notificaciones ya enviadas, el registro de un nombre vetado por la moderación, si lo hay, y registros de solicitudes rechazadas o de visitas grabados por versiones de prueba anteriores a la 1.2. Ninguno tiene tu perfil, solo números aleatorios (el del nombre vetado tiene también ese nombre). Para pedir que se borren, escribe al correo de contacto.</p>
+  <p>Para dejar de mostrar algo sin borrar todo, desactiva el elemento en "Lo que comparto". Se borra del servidor. No existe una opción para salir de la Plaza conservando los datos: para salir, usa "Borrar mis datos de la plaza".</p>
+  <p>Desinstalar la app no borra tus datos de la Plaza del servidor. Si ya no tienes la app, mira cómo pedir el borrado en <a href="delete-es.html">Cómo borrar la cuenta y los datos de la Plaza</a>.</p>
 
   <h1>Lo que Motiv NO hace</h1>
   <ul>
     <li>No recolecta datos personales identificables (nombre, correo electrónico, ubicación, contactos, etc.). En la Plaza de los amigos, solo se envía lo descrito arriba. La app no pide tu nombre real, correo ni teléfono.</li>
     <li>No usa SDKs de analítica, publicidad o rastreo de terceros</li>
-    <li>No vende, alquila ni comparte ningún dato con terceros. En la Plaza de los amigos, los datos se guardan en Google Firebase (proveedor de servicios) y solo los ven los amigos que aceptaste.</li>
+    <li>No vende, alquila ni comparte ningún dato con terceros. En la Plaza de los amigos, los datos se guardan en Google Firebase (proveedor de servicios) y solo los ve quien se describe en "Quién lo ve", arriba.</li>
     <li>No te rastrea entre apps o sitios web (la política de rastreo de Apple — "App Tracking Transparency" — no aplica porque Motiv simplemente no rastrea)</li>
   </ul>
   <p>Estas prácticas están declaradas formalmente en el archivo de privacidad (<em>Privacy Manifest</em>) que acompaña a la app en la App Store, exigido por la propia Apple.</p>
@@ -166,7 +170,7 @@
 
   <h1>Niños</h1>
   <p>Motiv no está dirigido a niños y no recolecta intencionalmente datos de menores de edad.</p>
-  <!-- CONFERIR: la Plaza no pide la edad en el código hoy. -->
+  <p>La Plaza de los amigos no pide tu edad ni la verifica. Si eres madre, padre o tutor y crees que un niño entró en la Plaza, escribe al correo de contacto de abajo para pedir el borrado de los datos.</p>
 
   <h1>Cambios en esta política</h1>
   <p>Si esta política se actualiza, la nueva fecha de actualización se indicará en la parte superior de esta página. Recomendamos revisarla periódicamente.</p>
